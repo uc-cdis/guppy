@@ -91,6 +91,8 @@
   },
   "overrides": {
     "moment": "npm:dayjs@^1.11.10",
+    "domutils": "^4.1.0",
+    "css-select": "^7.0.0",
     "@apollo/server": {
       "@graphql-tools/utils": "^12.0.2"
     }
